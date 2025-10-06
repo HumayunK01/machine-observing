@@ -1,0 +1,11 @@
+# Author: Khan Humayun
+# Roll No: 232860
+# Machine Observing - Prometheus Configuration
+
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "node-app"
+    static_configs:
+      - targets: ["node-app:3000"]

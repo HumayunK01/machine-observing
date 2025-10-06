@@ -1,0 +1,15 @@
+# Author: Khan Humayun
+# Roll No: 232860
+# Machine Observing - Docker Configuration for Node.js Application
+
+FROM node:18
+
+WORKDIR /usr/src/app
+
+COPY package*.json ./
+RUN npm install
+
+COPY . .
+
+EXPOSE 3000
+CMD ["node", "server.js"]
